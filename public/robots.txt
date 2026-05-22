@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bluepaper-landings.pages.dev/sitemap-index.xml
