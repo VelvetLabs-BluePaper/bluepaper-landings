@@ -1,0 +1,41 @@
+---
+import Landing from "../../../layouts/Landing.astro";
+import Hero from "../../../components/Hero.astro";
+---
+<Landing
+  title="Demo Landing - BluePaper"
+  description="Pagina de demostracion del stack de landings BluePaper sobre Cloudflare Pages."
+>
+  <Hero
+    brand="Cliente Demo"
+    headline="Tu negocio merece una landing rapida y profesional"
+    subhead="Optimizada para movil, lista en 24h, 100% Lighthouse. Esto es solo una demo del stack BluePaper Landings."
+    ctaLabel="Quiero la mia"
+    ctaHref="https://getbluepaper.com/contacto"
+  />
+  <section style="padding:80px 0;background:#f8fafc;">
+    <div class="container">
+      <h2 style="font-size:2rem;color:#1B3A5C;text-align:center;margin:0 0 48px;">Que incluye una landing BluePaper</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;">
+        <div style="background:#fff;padding:32px;border-radius:12px;border:1px solid #e2e8f0;">
+          <h3 style="color:#1B3A5C;margin:0 0 12px;">Performance edge</h3>
+          <p style="color:#475569;margin:0;">Servida desde 300+ datacenters Cloudflare. TTFB menor a 50ms global.</p>
+        </div>
+        <div style="background:#fff;padding:32px;border-radius:12px;border:1px solid #e2e8f0;">
+          <h3 style="color:#1B3A5C;margin:0 0 12px;">SEO ready</h3>
+          <p style="color:#475569;margin:0;">HTML estatico, metas OpenGraph, sitemap.xml, schema.org pre-cargado.</p>
+        </div>
+        <div style="background:#fff;padding:32px;border-radius:12px;border:1px solid #e2e8f0;">
+          <h3 style="color:#1B3A5C;margin:0 0 12px;">Deploy en 2 min</h3>
+          <p style="color:#475569;margin:0;">Push a main, build automatico, en linea en menos de 120 segundos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer style="background:#1B3A5C;color:#fff;padding:48px 0;text-align:center;">
+    <div class="container">
+      <p style="margin:0 0 8px;opacity:0.9;">Powered by <strong>BluePaper</strong> - Hospedado en Cloudflare Pages</p>
+      <p style="margin:0;opacity:0.6;font-size:0.9rem;">Demo generada por Velvet (VelvetLabs Tech)</p>
+    </div>
+  </footer>
+</Landing>
